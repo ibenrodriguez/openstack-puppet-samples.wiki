@@ -1,7 +1,6 @@
 Here's an example of the output from an install on Ubuntu 15.04 dvd install
 
-`
-iben@iben-GB-BXi7-5500:~$ sudo apt-get install puppet -y
+`iben@iben-GB-BXi7-5500:~$ sudo apt-get install puppet -y
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -2570,5 +2569,4 @@ Error: Could not find a suitable provider for vs_bridge
 Error: Could not find a suitable provider for vs_port
 Info: Creating state file /var/lib/puppet/state/state.yaml
 Notice: Finished catalog run in 1429.15 seconds
-iben@iben-GB-BXi7-5500:~$ 
-`
+iben@iben-GB-BXi7-5500:~$ `
